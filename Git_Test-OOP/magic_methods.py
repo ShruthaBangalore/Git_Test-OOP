@@ -37,7 +37,11 @@ class Food():
     def __getitem__(self, key):
         if key == "name":
             return self.name
+        elif key == "secret":
+            return "You've Discovered the Secret Good Job:"
     #This dunder is also different, in that it works like indexing something. You call forth an object and can index, to check if that's in your attribtue list. 
+
+# Keep in mind, that the "self.xyz" is just an attribute, and can be treated like a variable, the way it is done so in the "__str__" function part.
 
 #Constructing objects
 
@@ -52,3 +56,5 @@ print(dish2 > dish3)  #Using __gt__
 print(dish1 + dish3)  #Using __add__
 print("Garlic" in dish3) #Using __contains__
 print(dish1["name"]) #Using __getitem__
+print(dish3["secret"])
+
